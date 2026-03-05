@@ -104,8 +104,23 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Quote request form */}
-          <div className="bg-[#F8F8F8] rounded-2xl p-8 shadow-sm">
+          {/* Google Maps embed */}
+          <div className="rounded-2xl overflow-hidden shadow-sm h-64">
+            <iframe
+              src="https://maps.google.com/maps?q=35.246038,-120.666598&z=16&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="San Luis Obispo Painting Company location"
+            />
+          </div>
+        </div>
+
+        {/* Quote request form — full width below */}
+        <div className="mt-16">
+          <div className="bg-[#F8F8F8] rounded-2xl p-8 shadow-sm max-w-2xl mx-auto">
             <h3 className="text-xl font-bold text-black mb-6">Request a Quote</h3>
             <form className="space-y-5">
               <div>
